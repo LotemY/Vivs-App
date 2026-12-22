@@ -1,4 +1,4 @@
-# MyStockApp
+# Stonks
 
 A household inventory tracker that learns how fast you use things and tells you when it's time to restock. Built for two people sharing one home, Android only.
 

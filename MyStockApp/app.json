@@ -1,7 +1,7 @@
 {
   "expo": {
     "icon": "./assets/icon.png",
-    "name": "MyStockApp",
+    "name": "Stonks",
     "slug": "MyStockApp",
     "version": "1.0.0",
     "orientation": "portrait",
